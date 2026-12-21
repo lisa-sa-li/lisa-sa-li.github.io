@@ -1,0 +1,36 @@
+@use "sass:map";
+
+$colors: (
+    font: #333333,
+    backgroundC: #f6f5f1,
+    white: #fff,
+    primary: #f5ba23,
+    primary-hover: #cc9408,
+    primary-hover-2:#a17400,
+    purple: #5426a7,
+    blue: #1c749a,
+    img-background: #f6f5f1,
+);
+
+$fonts: (
+    body: "Muli",
+    header-bold: "futurabold",
+    header-med: "futuramedium",
+    header-alt: "Playfair Display",
+);
+
+$font-sizes: (
+    sm: 14px,
+);
+
+@function color($color-name) {
+    @return map.get($colors, $color-name); //(name of map, key)
+}
+
+@function font($fonts-name) {
+    @return map.get($fonts, $fonts-name); //(name of map, key)
+}
+
+@function size($size) {
+    @return map.get($font-sizes, $size); //(name of map, key)
+}
