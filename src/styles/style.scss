@@ -732,6 +732,21 @@ footer {
 
 /* END OF PROJECTS DIV (BOX 5)  */
 
+/* SCROLL REVEAL: added by useScrollReveal to [data-reveal] elements below the fold. */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+        opacity 0.6s ease-out,
+        transform 0.6s ease-out;
+
+    &.revealed {
+        opacity: 1;
+        transform: none;
+    }
+}
+
 /* ERROR PAGE */
 
 .error {

@@ -1,8 +1,10 @@
 ﻿import Layout from "../components/Layout";
 import ProjectList from "../components/ProjectList";
 import { featuredProjects, otherProjects } from "../content/projects";
+import useScrollReveal from "../hooks/useScrollReveal";
 
 export default function Home() {
+    useScrollReveal();
     return (
         <Layout>
             <div className="name-div" id="name-div">
@@ -23,14 +25,16 @@ export default function Home() {
 
             <div className="rtl-div" id="about">
                 <div>
-                    <h2 className="landing-h2 sans-serif-font">Who's this??</h2>
+                    <h2 className="landing-h2 sans-serif-font" data-reveal>
+                        Who's this??
+                    </h2>
                 </div>
 
                 <div
                     className="intro-text"
                     style={{ paddingTop: "0px", paddingBottom: "60px" }}
                 >
-                    <p>
+                    <p data-reveal>
                         I'm Lisa (she/her), a software engineer at Stripe. I studied
                         Engineering Science at the University of Toronto, graduating in
                         2022. My favourite work has always sat where software meets
@@ -38,13 +42,13 @@ export default function Home() {
                         design.
                     </p>
                     <br />
-                    <p>
+                    <p data-reveal>
                         At Stripe, I've built patent-pending foreign exchange
                         infrastructure, cut Global Payouts onboarding from 20 business
                         days to minutes, and led stablecoin projects on Treasury.
                     </p>
                     <br />
-                    <p>
+                    <p data-reveal>
                         Before Stripe, I led MakeUofT 2020, a 300-person hardware
                         hackathon. You'll find that and more below, and I'd love to hear
                         from you.

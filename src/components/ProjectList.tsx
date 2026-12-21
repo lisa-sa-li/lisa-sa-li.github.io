@@ -57,7 +57,7 @@ export default function ProjectList({
 
     return (
         <div className="project-div" style={style} id={id}>
-            <div className="p-hover-img project-hover-img">
+            <div className="p-hover-img project-hover-img" data-reveal>
                 <img
                     className="project-img"
                     alt={image.alt}
@@ -69,15 +69,27 @@ export default function ProjectList({
             <div className="project-list" style={listStyle}>
                 {groups.map((group) => (
                     <section key={group.heading}>
-                        <h2 id={group.id} className="landing-h2 serif-font project-h2">
+                        <h2
+                            id={group.id}
+                            className="landing-h2 serif-font project-h2"
+                            data-reveal
+                        >
                             {group.heading}
                         </h2>
-                        {group.intro && <p className="project-intro">{group.intro}</p>}
+                        {group.intro && (
+                            <p className="project-intro" data-reveal>
+                                {group.intro}
+                            </p>
+                        )}
                         <ul>
                             {group.projects.map((p) => {
                                 const category = CATEGORY_LABELS[p.category];
                                 return (
-                                    <li key={p.slug} onMouseEnter={() => show(p)}>
+                                    <li
+                                        key={p.slug}
+                                        onMouseEnter={() => show(p)}
+                                        data-reveal
+                                    >
                                         <a
                                             className="project-link"
                                             href={`/projects/${p.slug}`}

@@ -39,11 +39,11 @@ export default function Layout({
         <>
             <header>
                 <div className="header-container">
-                    <div className="logo-anim">
+                    <a className="logo-anim" href="/" aria-label="Lisa Li, home">
                         <div className="black-circle"></div>
                         <div className="yellow-circle"></div>
                         <p className="sans-serif-font logo-Li">Li.</p>
-                    </div>
+                    </a>
 
                     <div className="wrap-collabsible">
                         <input id="collapsible" className="toggle" type="checkbox" />
